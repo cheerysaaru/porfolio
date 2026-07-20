@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saarkesh — Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animation.css">
+</head>
+<body>
+
+
+<div class="bg-grid"></div>
+<div class="scan-beam"></div>
+<canvas id="bg-canvas"></canvas>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo"><span class="brk">[</span>Saarkesh<span class="brk">]</span></div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="scan-frame reveal in">
+      <span class="tag-label">CLASS: SOFTWARE_ENGINEER</span>
+      <span class="confidence">CONF: 0.98</span>
+      <div class="corner-tl"></div>
+      <div class="corner-br"></div>
+
+      <div class="eyebrow"><span class="dot"></span>PORTFOLIO.INIT()</div>
+      <h1 class="hero-name">SAAR<span class="accent">KESH</span></h1>
+      <div class="type-line" id="typeline"><span id="typeText"></span><span class="cursor">▊</span></div>
+      <p class="hero-desc">Computer Science undergraduate building software that sees, sorts, and ships — from CNNs that read road signs to full-stack platforms that go into production. I work across code and design, treating both as the same problem: make it work, then make it clear.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View GitHub →</a>
+        <a class="btn btn-ghost" href="#projects">See Projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow reveal">ABOUT</div>
+    <h2 class="reveal">Who I Am</h2>
+    <div class="about-grid">
+      <div class="about-body reveal">
+        <p>I'm a <strong>Computer Science undergraduate</strong> passionate about software engineering, full-stack development, and building user-focused digital solutions. I work with <strong>Java, Python, PHP, React JS</strong>, and relational databases, grounded in core software engineering principles — OOP, OOAD, and algorithm design.</p>
+        <p>Alongside development, I have a strong pull toward <strong>UI/UX design and creative technology</strong>. That combination lets me move from a wireframe to a working interface to a shipped feature without losing sight of how it actually feels to use.</p>
+      </div>
+      <div class="reveal">
+        <div class="stat-box">
+          <span class="k">FOCUS</span>
+          <span class="v">Full-stack development, computer vision, UI/UX design</span>
+        </div>
+        <div class="stat-box">
+          <span class="k">CORE STACK</span>
+          <span class="v">Java · Python · PHP · React JS · MySQL</span>
+        </div>
+        <div class="stat-box">
+          <span class="k">ALSO BUILDING</span>
+          <span class="v">CNN/OpenCV vision projects, Figma prototypes, brand &amp; video work</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow reveal">SKILLS</div>
+    <h2 class="reveal">Technical Toolkit</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <h3>LANGUAGES</h3>
+        <div class="tag-row">
+          <span class="tag">Java</span><span class="tag">Python</span><span class="tag">PHP</span>
+          <span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>FRONTEND</h3>
+        <div class="tag-row">
+          <span class="tag">React JS</span><span class="tag">Responsive Design</span>
+          <span class="tag">Component Architecture</span><span class="tag">Frontend Optimization</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>BACKEND</h3>
+        <div class="tag-row">
+          <span class="tag">PHP</span><span class="tag">REST API Fundamentals</span>
+          <span class="tag">Server-Side Logic</span><span class="tag">App Architecture</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>DATABASE</h3>
+        <div class="tag-row">
+          <span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">SQL</span>
+          <span class="tag">ER Design</span><span class="tag">Normalization</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>SOFTWARE ENGINEERING</h3>
+        <div class="tag-row">
+          <span class="tag">OOP</span><span class="tag">OOAD</span><span class="tag">Algorithms</span>
+          <span class="tag">SDLC</span><span class="tag">Debugging</span><span class="tag">Documentation</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>AI &amp; COMPUTER VISION</h3>
+        <div class="tag-row">
+          <span class="tag">CNNs</span><span class="tag">OpenCV</span><span class="tag">OCR</span>
+          <span class="tag">Image Processing</span><span class="tag">ML Fundamentals</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>UI / UX DESIGN</h3>
+        <div class="tag-row">
+          <span class="tag">Figma</span><span class="tag">Wireframing</span><span class="tag">Prototyping</span>
+          <span class="tag">Design Systems</span><span class="tag">User Flows</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>TOOLS</h3>
+        <div class="tag-row">
+          <span class="tag">VS Code</span><span class="tag">Git</span><span class="tag">GitHub</span>
+          <span class="tag">XAMPP</span><span class="tag">MySQL Workbench</span><span class="tag">Adobe CC</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow reveal">PROJECTS</div>
+    <h2 class="reveal">Selected Work</h2>
+    <div class="proj-grid">
+
+      <div class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-title">Road Sign Recognition System</div>
+        </div>
+        <div class="proj-stack">PYTHON · CNN · COMPUTER VISION</div>
+        <p class="proj-desc">Trained a convolutional neural network to classify traffic signs in real time, integrated into a desktop GUI for live predictions.</p>
+        <ul class="proj-features">
+          <li>CNN model training &amp; classification</li>
+          <li>Real-time detection</li>
+          <li>Desktop GUI integration</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-title">License Plate Recognition Tool</div>
+        </div>
+        <div class="proj-stack">PYTHON · OPENCV · OCR</div>
+        <p class="proj-desc">Automated license plate recognition pipeline — detects plates in images and extracts text via OCR.</p>
+        <ul class="proj-features">
+          <li>Image preprocessing &amp; contour detection</li>
+          <li>Plate localization</li>
+          <li>OCR-based text extraction</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-title">Logistics Marketplace Platform</div>
+        </div>
+        <div class="proj-stack">REACT JS · PHP · MYSQL</div>
+        <p class="proj-desc">A multi-user logistics marketplace built as a group project — frontend, backend API, and relational database from scratch.</p>
+        <ul class="proj-features">
+          <li>Multi-user web platform</li>
+          <li>Backend API integration</li>
+          <li>User management system</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-title">Traffic Data Analyzer</div>
+        </div>
+        <div class="proj-stack">PYTHON · TKINTER</div>
+        <p class="proj-desc">Desktop application that processes large traffic datasets and visualizes insights through a GUI.</p>
+        <ul class="proj-features">
+          <li>Dataset processing</li>
+          <li>File handling automation</li>
+          <li>GUI-based visualization</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-title">Flight Ticket Booking System</div>
+        </div>
+        <div class="proj-stack">PYTHON · OOP</div>
+        <p class="proj-desc">Console-based booking system managing reservations, seat allocation, pricing, and records.</p>
+        <ul class="proj-features">
+          <li>Booking &amp; seat management</li>
+          <li>Pricing calculation</li>
+          <li>Record storage</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-title">Mobile App UI Design</div>
+        </div>
+        <div class="proj-stack">FIGMA · UI/UX</div>
+        <p class="proj-desc">A mobile app interface designed for usability and visual consistency — from user flows to a working prototype.</p>
+        <ul class="proj-features">
+          <li>User flow creation</li>
+          <li>Wireframes → high-fidelity screens</li>
+          <li>Interactive prototype</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WORK / CREATIVE -->
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow reveal">EXPERIENCE</div>
+    <h2 class="reveal">Work &amp; Creative Practice</h2>
+
+    <div class="work-card reveal">
+      <div class="work-top">
+        <div class="work-title">Pentool — Digital Creative Agency</div>
+        <div class="work-role">Founder / Creative Developer</div>
+      </div>
+      <p>Digital solutions combining software development, branding, and creative technology — managing client projects across web development, branding, social media, video production, and UI/UX design.</p>
+      <div class="service-row">
+        <span class="tag">Website Development</span>
+        <span class="tag">UI/UX Design</span>
+        <span class="tag">Branding</span>
+        <span class="tag">Social Media Marketing</span>
+        <span class="tag">Video Editing</span>
+        <span class="tag">Content Creation</span>
+      </div>
+    </div>
+
+    <div class="mini-grid reveal">
+      <div class="mini-card">
+        <h4>Bison Production</h4>
+        <span>Branding · Social Media · Videography</span>
+        <p>Brand identity, promotional content, and digital media strategy.</p>
+      </div>
+      <div class="mini-card">
+        <h4>Cinerastudio.lk</h4>
+        <span>Branding · Photography · Design</span>
+        <p>Visual branding, photography concepts, and digital content.</p>
+      </div>
+      <div class="mini-card">
+        <h4>NutriMax</h4>
+        <span>Content Creation · Videography</span>
+        <p>Video content and marketing materials for brand awareness.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div class="eyebrow" style="justify-content:center;">CONTACT</div>
+      <h2>Let's Build Something</h2>
+      <p>Open to full-stack, software engineering, and internship opportunities. Reach out below.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:cheerysaark@gmail.com">Email Me →</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/arulalagan-saarkesh-b281b8359/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/cheerysaaru" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="brk">[</span>EOF<span class="brk">]</span> — Built by Saarkesh · <span id="year"></span>
+</footer>
+<script src="animation.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
